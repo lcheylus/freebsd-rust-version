@@ -1,7 +1,7 @@
-rustc 1.100.0 (0ef1bc386 2026-11-09)
+rustc 1.100.1 (20ddd0171 2026-11-25)
 binary: rustc
-commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a
-commit-date: 2026-11-09
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
 host: x86_64-unknown-freebsd
-release: 1.100.0
+release: 1.100.1
 LLVM version: 23.1.5
